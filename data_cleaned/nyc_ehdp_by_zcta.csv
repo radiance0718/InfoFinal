@@ -1,0 +1,216 @@
+uhfcode,zcta,uhf_name,borough,surface_temp_f,vegetative_cover_pct,tree_canopy_pct,ac_access_pct,poverty_pct
+101,10463,Kingsbridge - Riverdale,Bronx,92.1609,63.0,46.9313,89.0,16.53
+101,10471,Kingsbridge - Riverdale,Bronx,92.1609,63.0,46.9313,89.0,16.53
+102,10466,Northeast Bronx,Bronx,99.2054,36.0,20.4548,87.1,16.66
+102,10469,Northeast Bronx,Bronx,99.2054,36.0,20.4548,87.1,16.66
+102,10470,Northeast Bronx,Bronx,99.2054,36.0,20.4548,87.1,16.66
+102,10475,Northeast Bronx,Bronx,99.2054,36.0,20.4548,87.1,16.66
+103,10458,Fordham - Bronx Pk,Bronx,95.5097,40.0,25.8705,85.7,27.66
+103,10467,Fordham - Bronx Pk,Bronx,95.5097,40.0,25.8705,85.7,27.66
+103,10468,Fordham - Bronx Pk,Bronx,95.5097,40.0,25.8705,85.7,27.66
+104,10461,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+104,10462,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+104,10464,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+104,10465,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+104,10472,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+104,10473,Pelham - Throgs Neck,Bronx,95.9564,46.0,22.3106,90.2,21.45
+105,10453,Crotona - Tremont,Bronx,97.6973,32.0,21.4424,79.1,33.91
+105,10457,Crotona - Tremont,Bronx,97.6973,32.0,21.4424,79.1,33.91
+105,10460,Crotona - Tremont,Bronx,97.6973,32.0,21.4424,79.1,33.91
+106,10451,High Bridge - Morrisania,Bronx,99.4396,21.0,12.986,82.4,35.26
+106,10452,High Bridge - Morrisania,Bronx,99.4396,21.0,12.986,82.4,35.26
+106,10456,High Bridge - Morrisania,Bronx,99.4396,21.0,12.986,82.4,35.26
+107,10454,Hunts Point - Mott Haven,Bronx,100.6503,18.0,7.084,83.3,35.79
+107,10455,Hunts Point - Mott Haven,Bronx,100.6503,18.0,7.084,83.3,35.79
+107,10459,Hunts Point - Mott Haven,Bronx,100.6503,18.0,7.084,83.3,35.79
+107,10474,Hunts Point - Mott Haven,Bronx,100.6503,18.0,7.084,83.3,35.79
+201,11211,Greenpoint,Brooklyn,99.579,14.0,8.8518,93.4,16.7
+201,11222,Greenpoint,Brooklyn,99.579,14.0,8.8518,93.4,16.7
+202,11201,Downtown - Heights - Slope,Brooklyn,97.572,22.0,15.9554,91.1,12.51
+202,11205,Downtown - Heights - Slope,Brooklyn,97.572,22.0,15.9554,91.1,12.51
+202,11215,Downtown - Heights - Slope,Brooklyn,97.572,22.0,15.9554,91.1,12.51
+202,11217,Downtown - Heights - Slope,Brooklyn,97.572,22.0,15.9554,91.1,12.51
+202,11231,Downtown - Heights - Slope,Brooklyn,97.572,22.0,15.9554,91.1,12.51
+203,11212,Bedford Stuyvesant - Crown Heights,Brooklyn,98.4713,25.0,17.5919,86.2,22.6
+203,11213,Bedford Stuyvesant - Crown Heights,Brooklyn,98.4713,25.0,17.5919,86.2,22.6
+203,11216,Bedford Stuyvesant - Crown Heights,Brooklyn,98.4713,25.0,17.5919,86.2,22.6
+203,11233,Bedford Stuyvesant - Crown Heights,Brooklyn,98.4713,25.0,17.5919,86.2,22.6
+203,11238,Bedford Stuyvesant - Crown Heights,Brooklyn,98.4713,25.0,17.5919,86.2,22.6
+204,11207,East New York,Brooklyn,99.8959,29.0,14.7548,87.5,23.43
+204,11208,East New York,Brooklyn,99.8959,29.0,14.7548,87.5,23.43
+205,11220,Sunset Park,Brooklyn,96.2851,29.0,15.0487,93.1,21.97
+205,11232,Sunset Park,Brooklyn,96.2851,29.0,15.0487,93.1,21.97
+206,11204,Borough Park,Brooklyn,98.5773,24.0,16.4552,91.5,21.52
+206,11218,Borough Park,Brooklyn,98.5773,24.0,16.4552,91.5,21.52
+206,11219,Borough Park,Brooklyn,98.5773,24.0,16.4552,91.5,21.52
+206,11230,Borough Park,Brooklyn,98.5773,24.0,16.4552,91.5,21.52
+207,11203,East Flatbush - Flatbush,Brooklyn,97.9668,30.0,21.0179,89.6,14.44
+207,11210,East Flatbush - Flatbush,Brooklyn,97.9668,30.0,21.0179,89.6,14.44
+207,11225,East Flatbush - Flatbush,Brooklyn,97.9668,30.0,21.0179,89.6,14.44
+207,11226,East Flatbush - Flatbush,Brooklyn,97.9668,30.0,21.0179,89.6,14.44
+208,11234,Canarsie - Flatlands,Brooklyn,95.879,41.0,16.3666,91.9,12.66
+208,11236,Canarsie - Flatlands,Brooklyn,95.879,41.0,16.3666,91.9,12.66
+208,11239,Canarsie - Flatlands,Brooklyn,95.879,41.0,16.3666,91.9,12.66
+209,11209,Bensonhurst - Bay Ridge,Brooklyn,94.823,28.0,14.2306,92.6,15.04
+209,11214,Bensonhurst - Bay Ridge,Brooklyn,94.823,28.0,14.2306,92.6,15.04
+209,11228,Bensonhurst - Bay Ridge,Brooklyn,94.823,28.0,14.2306,92.6,15.04
+209,11425,Bensonhurst - Bay Ridge,Brooklyn,94.823,28.0,14.2306,92.6,15.04
+210,11223,Coney Island - Sheepshead Bay,Brooklyn,97.1147,23.0,15.2418,91.5,19.31
+210,11224,Coney Island - Sheepshead Bay,Brooklyn,97.1147,23.0,15.2418,91.5,19.31
+210,11229,Coney Island - Sheepshead Bay,Brooklyn,97.1147,23.0,15.2418,91.5,19.31
+210,11235,Coney Island - Sheepshead Bay,Brooklyn,97.1147,23.0,15.2418,91.5,19.31
+211,11206,Williamsburg - Bushwick,Brooklyn,100.5914,18.0,12.5158,89.0,26.16
+211,11221,Williamsburg - Bushwick,Brooklyn,100.5914,18.0,12.5158,89.0,26.16
+211,11237,Williamsburg - Bushwick,Brooklyn,100.5914,18.0,12.5158,89.0,26.16
+301,10031,Washington Heights,Manhattan,93.9955,35.0,27.2105,91.2,18.66
+301,10032,Washington Heights,Manhattan,93.9955,35.0,27.2105,91.2,18.66
+301,10033,Washington Heights,Manhattan,93.9955,35.0,27.2105,91.2,18.66
+301,10034,Washington Heights,Manhattan,93.9955,35.0,27.2105,91.2,18.66
+301,10040,Washington Heights,Manhattan,93.9955,35.0,27.2105,91.2,18.66
+302,10026,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+302,10027,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+302,10030,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+302,10037,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+302,10039,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+302,10115,Central Harlem - Morningside Heights,Manhattan,97.4324,29.0,20.6768,83.5,25.22
+303,10029,East Harlem,Manhattan,97.5541,31.0,14.5933,85.0,32.86
+303,10035,East Harlem,Manhattan,97.5541,31.0,14.5933,85.0,32.86
+304,10023,Upper West Side,Manhattan,95.5242,29.0,22.3844,91.7,11.51
+304,10024,Upper West Side,Manhattan,95.5242,29.0,22.3844,91.7,11.51
+304,10025,Upper West Side,Manhattan,95.5242,29.0,22.3844,91.7,11.51
+304,10069,Upper West Side,Manhattan,95.5242,29.0,22.3844,91.7,11.51
+305,10021,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10028,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10044,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10065,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10075,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10128,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+305,10162,Upper East Side,Manhattan,96.4139,22.0,17.0266,96.3,7.33
+306,10001,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10011,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10018,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10019,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10020,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10036,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10103,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10110,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10111,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10112,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10119,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+306,10199,Chelsea - Clinton,Manhattan,98.2559,11.0,7.1955,97.5,11.95
+307,10010,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10016,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10017,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10022,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10152,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10153,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10154,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10165,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10167,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10168,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10169,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10170,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10171,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10172,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10173,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10174,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+307,10177,Gramercy Park - Murray Hill,Manhattan,97.5106,13.0,10.5076,94.3,8.87
+308,10012,Greenwich Village - SoHo,Manhattan,98.0472,13.0,9.3442,97.8,8.89
+308,10013,Greenwich Village - SoHo,Manhattan,98.0472,13.0,9.3442,97.8,8.89
+308,10014,Greenwich Village - SoHo,Manhattan,98.0472,13.0,9.3442,97.8,8.89
+309,10002,Union Square - Lower East Side,Manhattan,97.7563,25.0,20.6023,92.3,20.06
+309,10003,Union Square - Lower East Side,Manhattan,97.7563,25.0,20.6023,92.3,20.06
+309,10009,Union Square - Lower East Side,Manhattan,97.7563,25.0,20.6023,92.3,20.06
+310,10004,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10005,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10006,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10007,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10038,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10271,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10278,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10279,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10280,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+310,10282,Lower Manhattan,Manhattan,93.5133,24.0,14.1067,97.5,9.74
+401,11101,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11102,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11103,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11104,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11105,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11106,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+401,11109,Long Island City - Astoria,Queens,99.0992,18.0,10.411,92.5,11.36
+402,11368,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11369,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11370,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11371,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11372,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11373,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11377,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+402,11378,West Queens,Queens,99.8847,24.0,13.4604,94.3,13.9
+403,11351,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11354,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11355,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11356,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11357,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11358,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11359,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+403,11360,Flushing - Clearview,Queens,99.3731,38.0,19.8521,94.1,14.94
+404,11361,Bayside - Little Neck,Queens,96.6149,55.0,34.1789,93.7,7.64
+404,11362,Bayside - Little Neck,Queens,96.6149,55.0,34.1789,93.7,7.64
+404,11363,Bayside - Little Neck,Queens,96.6149,55.0,34.1789,93.7,7.64
+404,11364,Bayside - Little Neck,Queens,96.6149,55.0,34.1789,93.7,7.64
+405,11374,Ridgewood - Forest Hills,Queens,96.622,45.0,26.3968,94.0,10.35
+405,11375,Ridgewood - Forest Hills,Queens,96.622,45.0,26.3968,94.0,10.35
+405,11379,Ridgewood - Forest Hills,Queens,96.622,45.0,26.3968,94.0,10.35
+405,11385,Ridgewood - Forest Hills,Queens,96.622,45.0,26.3968,94.0,10.35
+406,11365,Fresh Meadows,Queens,98.6226,46.0,26.1985,94.8,11.53
+406,11366,Fresh Meadows,Queens,98.6226,46.0,26.1985,94.8,11.53
+406,11367,Fresh Meadows,Queens,98.6226,46.0,26.1985,94.8,11.53
+407,11414,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11415,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11416,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11417,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11418,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11419,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11420,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11421,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+407,11424,Southwest Queens,Queens,100.3215,29.0,15.6821,93.0,10.62
+408,11412,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11423,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11430,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11432,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11433,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11434,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11435,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11436,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+408,11451,Jamaica,Queens,101.371,35.0,20.087,87.0,12.7
+409,11001,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11003,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11004,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11005,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11040,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11411,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11413,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11422,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11426,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11427,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11428,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+409,11429,Southeast Queens,Queens,100.5816,44.0,21.7619,92.5,6.78
+410,11691,Rockaways,Queens,92.7299,37.0,13.2571,83.2,19.66
+410,11692,Rockaways,Queens,92.7299,37.0,13.2571,83.2,19.66
+410,11693,Rockaways,Queens,92.7299,37.0,13.2571,83.2,19.66
+410,11694,Rockaways,Queens,92.7299,37.0,13.2571,83.2,19.66
+410,11697,Rockaways,Queens,92.7299,37.0,13.2571,83.2,19.66
+501,10302,Port Richmond,Staten Island,99.1054,41.0,21.5901,90.7,17.08
+501,10303,Port Richmond,Staten Island,99.1054,41.0,21.5901,90.7,17.08
+501,10310,Port Richmond,Staten Island,99.1054,41.0,21.5901,90.7,17.08
+502,10301,Stapleton - St. George,Staten Island,94.9722,51.0,30.092,93.3,14.72
+502,10304,Stapleton - St. George,Staten Island,94.9722,51.0,30.092,93.3,14.72
+502,10305,Stapleton - St. George,Staten Island,94.9722,51.0,30.092,93.3,14.72
+503,10311,Willowbrook,Staten Island,94.8409,61.0,30.9026,96.0,10.1
+503,10314,Willowbrook,Staten Island,94.8409,61.0,30.9026,96.0,10.1
+504,10306,South Beach - Tottenville,Staten Island,94.8645,59.0,31.9619,97.0,6.68
+504,10307,South Beach - Tottenville,Staten Island,94.8645,59.0,31.9619,97.0,6.68
+504,10308,South Beach - Tottenville,Staten Island,94.8645,59.0,31.9619,97.0,6.68
+504,10309,South Beach - Tottenville,Staten Island,94.8645,59.0,31.9619,97.0,6.68
+504,10312,South Beach - Tottenville,Staten Island,94.8645,59.0,31.9619,97.0,6.68
+9999,99999,,,,,,,
