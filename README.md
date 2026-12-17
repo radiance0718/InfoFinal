@@ -113,13 +113,13 @@ Open the local URL displayed in your terminal (typically `http://localhost:8501`
 4. In **View 2**, compare the bold cyan (`Coastal`) and orange (`Inland`) mean polylines across all five normalized axes to see how temperature, greenery, building coverage, and poverty co-vary between regimes.
 
 ### Example 2: Diagnosing a High-Risk Neighborhood's Cooling Residual
-1. In the top control bar, open **3. Focal ZCTA (Coordinated Highlight)** and select `10458 — Fordham / Bronx Park (Inland)` (or any neighborhood of interest).
-2. **View 1** immediately outlines `10458` in gold on the temperature map; toggle the overlay between `Vegetative Cover (%)` and `Socioeconomic Rings (Poverty %)` to inspect its local greenery and poverty burden without color mixing.
+1. In the top control bar, open **3. Focal ZCTA (Coordinated Highlight)** and select `10458 — Bedford Park-Fordham North (Coastal)` (or any neighborhood of interest).
+2. **View 1** immediately outlines `10458` in gold on the temperature map; toggle the overlay between `Vegetative Cover (%)` and `Socioeconomic Rings (Poverty %)` to inspect its local greenery (`32.1%`) and poverty burden (`31.3%`) without color mixing.
 3. **View 3** highlights `10458` with a gold diamond and draws a vertical gold residual line to its stratum regression baseline, while the diagnostic banner reports its exact observed vs. expected temperature and residual (`°F`).
 4. Click **Clear Select** in the top-right corner to reset all filters and return **Focal ZCTA** to `None`.
 
 ### Example 3: Brushing High-Poverty Neighborhoods Across All Three Views
 1. In the top control bar, set **4. View 2 Axis Brushing Factor** to `Poverty Rate (%)`.
-2. Drag the **Brush Range** slider to `25.0 – 45.0` to isolate the highest-poverty ZCTAs in NYC.
+2. Drag the **Brush Range** slider to `25.0 – 45.2` to isolate the 29 highest-poverty ZCTAs in NYC.
 3. **View 1** filters the map to highlight where high-poverty neighborhoods cluster spatially (e.g., South Bronx, Central Brooklyn, East Harlem), **View 2** isolates their five-factor profiles, and **View 3** recalculates the OLS regression slopes specifically for this vulnerable cohort.
 
