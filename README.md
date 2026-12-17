@@ -28,9 +28,7 @@ pip install -r requirements.txt
 .
 ├── app.py                     # Main coordinated three-view Streamlit + Altair dashboard
 ├── fetch_clean_nyc_heat.py    # Multi-source data acquisition, cleaning, and ZCTA alignment pipeline
-├── sketch_app.py              # Standalone data-independent UI wireframe prototype
 ├── requirements.txt           # Python package dependencies
-├── abstract.md                # Project abstract
 ├── README.md                  # Documentation and usage guide
 └── data_cleaned/              # Pre-cleaned ZCTA master table, GeoJSON boundaries, and intermediate CSVs
 ```
@@ -63,8 +61,6 @@ streamlit run app.py
 ```
 
 Open the local URL displayed in your terminal (typically `http://localhost:8501`) in your browser.
-
-*(Optional: To preview the standalone data-independent UI wireframe prototype, run `streamlit run sketch_app.py`.)*
 
 ---
 
