@@ -57,6 +57,51 @@ COASTAL_COLORS = {
 HEX_SVG_PATH = "M0,-1 L0.866,-0.5 L0.866,0.5 L0,1 L-0.866,0.5 L-0.866,-0.5 Z"
 
 
+def _simplify_ring(ring: list, tol: float = 0.00045, decimals: int = 4) -> list:
+    """
+    Lightweight vertex thinning + coordinate rounding (4 decimals ~ 11m precision)
+    to shrink GeoJSON payload by ~8-10x without visible distortion at city scale.
+    """
+    if not ring or len(ring) <= 4:
+        return [[round(pt[0], decimals), round(pt[1], decimals)] for pt in ring]
+
+    out = [[round(ring[0][0], decimals), round(ring[0][1], decimals)]]
+    last_x, last_y = out[0]
+    for pt in ring[1:-1]:
+        x, y = round(pt[0], decimals), round(pt[1], decimals)
+        if abs(x - last_x) >= tol or abs(y - last_y) >= tol:
+            out.append([x, y])
+            last_x, last_y = x, y
+    end_pt = [round(ring[-1][0], decimals), round(ring[-1][1], decimals)]
+    if end_pt != out[-1]:
+        out.append(end_pt)
+    if len(out) < 4:
+        return [[round(pt[0], decimals), round(pt[1], decimals)] for pt in ring]
+    return out
+
+
+def _simplify_geojson(geojson_data: dict, tol: float = 0.00045, decimals: int = 4) -> dict:
+    simplified_features = []
+    for feat in geojson_data.get("features", []):
+        geom = feat.get("geometry", {})
+        gtype = geom.get("type", "")
+        coords = geom.get("coordinates", [])
+        if gtype == "Polygon":
+            new_coords = [_simplify_ring(r, tol, decimals) for r in coords]
+        elif gtype == "MultiPolygon":
+            new_coords = [[_simplify_ring(r, tol, decimals) for r in poly] for poly in coords]
+        else:
+            new_coords = coords
+        simplified_features.append(
+            {
+                "type": "Feature",
+                "properties": feat.get("properties", {}),
+                "geometry": {"type": gtype, "coordinates": new_coords},
+            }
+        )
+    return {"type": "FeatureCollection", "features": simplified_features}
+
+
 # ==========================================
 # Data Loading & Caching
 # ==========================================
@@ -82,7 +127,7 @@ def load_data():
     ].copy()
 
     with open(geojson_path, "r", encoding="utf-8") as f:
-        geojson_data = json.load(f)
+        geojson_data = _simplify_geojson(json.load(f))
 
     return df_master, geojson_data
 
@@ -219,7 +264,7 @@ def reset_all_selections():
     st.session_state["borough_filter"] = all_boroughs
     st.session_state["coastal_filter"] = all_coastal_groups
     st.session_state["brush_axis_filter"] = "Surface Temp (°F)"
-    st.session_state["focal_zcta"] = "10458"
+    st.session_state["focal_zcta"] = "None"
     for factor_label in CORE_FACTORS:
         st.session_state.pop(f"brush_slider_{factor_label}", None)
 
@@ -299,12 +344,11 @@ if df_filtered.empty:
 
 with ctrl_c3:
     if "focal_zcta" not in st.session_state:
-        st.session_state["focal_zcta"] = "10458"
-    zcta_opts = df_filtered["zcta"].sort_values().tolist()
-    zcta_fmt = {
-        r["zcta"]: f"{r['zcta']} — {r['neighborhood_name']} ({r['coastal_group']})"
-        for _, r in df_filtered.iterrows()
-    }
+        st.session_state["focal_zcta"] = "None"
+    zcta_opts = ["None"] + df_filtered["zcta"].sort_values().tolist()
+    zcta_fmt = {"None": "None"}
+    for _, r in df_filtered.iterrows():
+        zcta_fmt[r["zcta"]] = f"{r['zcta']} — {r['neighborhood_name']} ({r['coastal_group']})"
     def_idx = zcta_opts.index(st.session_state["focal_zcta"]) if st.session_state["focal_zcta"] in zcta_opts else 0
     focal_zcta = st.selectbox(
         "3. Focal ZCTA (Coordinated Highlight)",
@@ -374,7 +418,7 @@ with col_v1:
     if park_features:
         park_layer = (
             alt.Chart(alt.Data(values=park_features))
-            .mark_geoshape(fill="#14532d", fillOpacity=0.55, stroke="#166534", strokeWidth=0.8)
+            .mark_geoshape(fill="#334155", fillOpacity=0.65, stroke="#475569", strokeWidth=0.8)
             .encode(
                 tooltip=[
                     alt.Tooltip("properties.label:N", title="Area"),
@@ -397,10 +441,10 @@ with col_v1:
             .mark_point(
                 shape=HEX_SVG_PATH,
                 filled=True,
-                color="#10b981",
-                stroke="#022c22",
-                strokeWidth=0.9,
-                opacity=0.80,
+                color="#0284c7",
+                stroke="#f8fafc",
+                strokeWidth=1.0,
+                opacity=0.88,
             )
             .encode(
                 longitude="centroid_lon:Q",
@@ -478,10 +522,11 @@ with col_v1:
         )
         map_layers = (base_map_layer + bldg_overlay).resolve_scale(size="independent")
 
+    v1_focal_suffix = f" (Gold Outline = Focal ZCTA {focal_zcta})" if focal_zcta != "None" else ""
     st.altair_chart(
         map_layers.properties(
             height=520,
-            title=f"Base: Satellite Surface Temp (°F) | Overlay: {overlay_mode} (Gold Outline = Focal ZCTA {focal_zcta})",
+            title=f"Base: Satellite Surface Temp (°F) | Overlay: {overlay_mode}{v1_focal_suffix}",
         ),
         width="stretch",
     )
@@ -593,10 +638,16 @@ with col_v3:
         )
     )
 
+    is_city_only = strat_mode == STRAT_CITY
     city_ols_layer = (
         alt.Chart(df_reg)
         .transform_regression(x_col, y_col)
-        .mark_line(color="#e2e8f0", strokeDash=[5, 4], strokeWidth=1.8, opacity=0.65)
+        .mark_line(
+            color="#e11d48" if is_city_only else "#94a3b8",
+            strokeDash=[6, 4],
+            strokeWidth=3.2 if is_city_only else 2.0,
+            opacity=1.0 if is_city_only else 0.85,
+        )
         .encode(x=f"{x_col}:Q", y="surface_temp_f:Q")
     )
 
@@ -628,10 +679,21 @@ with col_v3:
         )
         reg_layers = reg_layers + res_rule_layer + focal_diamond
 
+    v3_subtitle = (
+        f"Dashed = Citywide Baseline (r = {city_r:+.2f})"
+        if is_city_only
+        else f"Solid = Stratum Slopes | Dashed = Citywide Baseline (r = {city_r:+.2f})"
+    )
+    if focal_zcta != "None":
+        v3_subtitle += " | Gold Rule = Focal Residual"
+
     st.altair_chart(
         reg_layers.properties(
             height=330,
-            title=f"Stratified OLS Fit ({strat_mode} | Solid Lines = Stratum Slopes, Dashed = Citywide Baseline r={city_r:+.2f}, Gold Rule = Focal Residual)",
+            title=alt.TitleParams(
+                text=f"OLS Regression Fit: {strat_mode}",
+                subtitle=v3_subtitle,
+            ),
         ),
         width="stretch",
     )
@@ -746,10 +808,11 @@ pcp_focal_line = (
     )
 )
 
+v2_focal_suffix = f", Gold = Focal ZCTA {focal_zcta}" if focal_zcta != "None" else ""
 st.altair_chart(
     (pcp_individual + pcp_centroids + pcp_focal_line).properties(
         height=340,
-        title=f"Five-Factor Normalized Parallel Coordinates (Colored by {pcp_legend_title}; Bold Lines = Stratum Means, Gold = Focal ZCTA {focal_zcta})",
+        title=f"Five-Factor Normalized Parallel Coordinates (Colored by {pcp_legend_title}; Bold Lines = Stratum Means{v2_focal_suffix})",
     ),
     width="stretch",
 )
